@@ -1,4 +1,7 @@
 # MAT122
+(Summer 2026)
+@ BRAC University, Bangladesh
+
 ### **About**
 This course is both easy and hard. Upto mid, it' all about circles, straight lines and conics you learnt in HSC level. Post mid stuff are diffferent, bit newer, bit harder but yeah those are doable. The concepts are long, and might tire you up so have some water and stay focused. Missing out a small part of concept can cost you a lot of pain.
 ### Doing well in this course
